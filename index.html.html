@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barangay Record Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Barangay Record Management System</h1>
+
+    <div id="login-section" class="card">
+      <h2>Login</h2>
+      <input type="text" id="login-username" placeholder="Username">
+      <input type="password" id="login-password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p>Don't have an account? <a href="#" onclick="showSignup()">Sign up here</a></p>
+    </div>
+
+    <div id="signup-section" class="card hidden">
+      <h2>Sign Up</h2>
+      <input type="text" id="signup-username" placeholder="Username">
+      <input type="email" id="signup-email" placeholder="Email">
+      <input type="password" id="signup-password" placeholder="Password">
+      <button onclick="signup()">Create Account</button>
+      <p>Already have an account? <a href="#" onclick="showLogin()">Login here</a></p>
+    </div>
+
+    <div id="main-section" class="card hidden">
+      <h2 id="welcome-text"></h2>
+      <button onclick="showAddForm()">Add Resident Record</button>
+      <button onclick="viewResidents()">View All Residents</button>
+      <button onclick="deleteResident()">Delete Resident</button>
+      <button onclick="viewLoginHistory()">View Login History</button>
+      <button onclick="logout()">Logout</button>
+
+      <div id="output" class="output"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
